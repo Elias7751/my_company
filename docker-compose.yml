@@ -1,14 +1,42 @@
 services:
-  aptdev-web:
+  website:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: aptdev-website
-    restart: always
+    restart: unless-stopped
     ports:
-      - "3000:3000"
+      - "${WEB_PORT:-3000}:3000"
     environment:
-      - NODE_ENV=production
+      NODE_ENV: production
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set a strong ADMIN_PASSWORD in Portainer}
     volumes:
-      - ./data:/app/data
+      - website_content:/app/data
 
+  whatsapp-bot:
+    build:
+      context: ./whatsapp-bot
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "${BOT_PORT:-8080}:8080"
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      DB_PATH: /app/data/bot.sqlite
+      WHATSAPP_ACCESS_TOKEN: ${WHATSAPP_ACCESS_TOKEN:?Set WHATSAPP_ACCESS_TOKEN in Portainer}
+      WHATSAPP_VERIFY_TOKEN: ${WHATSAPP_VERIFY_TOKEN:?Set WHATSAPP_VERIFY_TOKEN in Portainer}
+      WHATSAPP_APP_SECRET: ${WHATSAPP_APP_SECRET:?Set WHATSAPP_APP_SECRET in Portainer}
+      WHATSAPP_API_VERSION: ${WHATSAPP_API_VERSION:-v22.0}
+      AI_PROVIDER: ${AI_PROVIDER:-gemini}
+      AI_API_KEY: ${AI_API_KEY:?Set AI_API_KEY in Portainer}
+      AI_MODEL: ${AI_MODEL:-gemini-3.5-flash-lite}
+      AI_BASE_URL: ${AI_BASE_URL:-https://api.openai.com/v1}
+      ADMIN_TOKEN: ${BOT_ADMIN_TOKEN:-}
+      ADMIN_WHATSAPP_NUMBER: ${ADMIN_WHATSAPP_NUMBER:-}
+      LEAD_WEBHOOK_URL: ${LEAD_WEBHOOK_URL:-}
+    volumes:
+      - whatsapp_bot_data:/app/data
+
+volumes:
+  website_content:
+  whatsapp_bot_data:

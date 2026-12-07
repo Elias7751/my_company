@@ -27,9 +27,9 @@ RUN adduser --system --uid 1001 nextjs
 
 COPY --from=builder /app/public ./public
 
-# إعداد صلاحيات ملفات Next.js المستقلة
-RUN mkdir .next
-RUN chown nextjs:nodejs .next
+# إعداد مجلدات Next.js والبيانات الدائمة مع صلاحيات التشغيل
+RUN mkdir -p .next data \
+    && chown -R nextjs:nodejs .next data
 
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
