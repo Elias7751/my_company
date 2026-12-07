@@ -27,3 +27,8 @@ stitch_interactive_motion_agency_portfolio/
 SKILL.md*
 
 tsconfig.tsbuildinfo
+
+# WhatsApp bot local secrets and runtime data
+**/.env
+**/data/
+**/node_modules/
