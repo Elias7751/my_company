@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.gitignore
+*.log
+stitch_interactive_motion_agency_portfolio
+stitch_interactive_motion_agency_portfolio.zip
+SKILL.md*
+

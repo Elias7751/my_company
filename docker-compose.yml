@@ -1,0 +1,14 @@
+services:
+  aptdev-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aptdev-website
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data
+

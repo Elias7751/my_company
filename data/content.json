@@ -1,0 +1,428 @@
+{
+  "projects": {
+    "en": [
+      {
+        "id": "project-2306",
+        "tag": "KEYNOTE SPOTLIGHT",
+        "category": "ARCHITECTURAL CGI",
+        "categoryKey": "cgi",
+        "title": "kjfdsvo",
+        "tagline": "l;k;k;lk",
+        "description": "kljljpip;'[k'[",
+        "techTags": [
+          "Spatial Audio",
+          "Ray-Tracing",
+          "Lumen GI"
+        ],
+        "systemBadge": "تطبيق الدفتر المحاسبي ",
+        "badgeColor": "secondary",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBSYs4TS5BN9_odNPph_rUeZiywmNiHkqN3gqbSdkycBIGLEij-QDNGQ4wUnutIZfIuE6tuv-klqQ67t8Y0UOGONtyyafGqmcmVXBdMfaOEn5nEnKXVuXGL2L4Uusbaq9yzxsfkIZWbJkFu0Y-NKF1an9pTndQiOJr1S7IKub2nu1AVZrLBCywOPwm4bhsOjj0DmP1elJmMN4BPVG8LK-D6kaVX50l8mi7xkUbEYYs",
+        "link": "#contact",
+        "featured": true,
+        "stats": [
+          {
+            "label": "FIDELITY",
+            "value": "8K UHD"
+          },
+          {
+            "label": "PIPELINE",
+            "value": "Unreal 5.4"
+          },
+          {
+            "label": "FRAMERATE",
+            "value": "60 FPS"
+          }
+        ]
+      },
+      {
+        "id": "neo-metropolis",
+        "tag": "KEYNOTE SPOTLIGHT",
+        "category": "ARCHITECTURAL CGI",
+        "categoryKey": "cgi",
+        "title": "Neo-Metropolis 3D",
+        "tagline": "Full-scale sovereign digital twin rendered in 8K realtime.",
+        "description": "A landmark sovereign urban masterplan visualized with cinematic fidelity. Features interactive realtime Lumen lighting simulation, dynamic time-of-day choreography, and spatial acoustic immersion.",
+        "techTags": [
+          "Spatial Audio",
+          "Ray-Tracing",
+          "Lumen GI",
+          "8K Realtime"
+        ],
+        "systemBadge": "UNREAL ENGINE 5.4 // 8K MASTER",
+        "badgeColor": "secondary",
+        "featured": false,
+        "stats": [
+          {
+            "label": "FIDELITY",
+            "value": "8K UHD"
+          },
+          {
+            "label": "PIPELINE",
+            "value": "Unreal 5.4"
+          },
+          {
+            "label": "FRAMERATE",
+            "value": "60 FPS"
+          }
+        ],
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBSYs4TS5BN9_odNPph_rUeZiywmNiHkqN3gqbSdkycBIGLEij-QDNGQ4wUnutIZfIuE6tuv-klqQ67t8Y0UOGONtyyafGqmcmVXBdMfaOEn5nEnKXVuXGL2L4Uusbaq9yzxsfkIZWbJkFu0Y-NKF1an9pTndQiOJr1S7IKub2nu1AVZrLBCywOPwm4bhsOjj0DmP1elJmMN4BPVG8LK-D6kaVX50l8mi7xkUbEYYs",
+        "link": "#contact"
+      },
+      {
+        "id": "aether-fintech",
+        "tag": "PROJECT 02",
+        "category": "WEB PLATFORM & WEBGL",
+        "categoryKey": "webgl",
+        "title": "Aether Fintech OS",
+        "tagline": "Sub-millisecond institutional trading terminal with volumetric 3D telemetry.",
+        "description": "Next-generation enterprise financial terminal featuring a 3D volumetric liquidity depth map, high-throughput WebSocket kernel, and surgical low-latency interactions.",
+        "techTags": [
+          "WebGL Order Book",
+          "WebSocket Core",
+          "TypeScript",
+          "Zero Latency"
+        ],
+        "systemBadge": "ZERO LATENCY ARCHITECTURE",
+        "badgeColor": "primary",
+        "stats": [
+          {
+            "label": "LATENCY",
+            "value": "< 1.2ms"
+          },
+          {
+            "label": "FRAMEWORK",
+            "value": "Next.js 15"
+          },
+          {
+            "label": "DATA FEED",
+            "value": "100k msg/s"
+          }
+        ],
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAAMpfZ90KdZnfCvn7PHYum0Qkrtq4u35KAmmsNTBxg5KaLHI9TaWs3H988OalJ0gwrdg-iW2RET8PA9_CuGhUQCabnoABkphyLV6-OF6q7RX8azziVyQAigSqhQNg-999VQbxuYTuTuNXgCrpYPhKvtN8K8fDWNV4Vrm16HMaNAmoP9-fV-Df8kJ9E6PZCahGNwaIlX8thDYORda_YDWBsJCpamL6C0wqHVxS20cQ",
+        "link": "#contact",
+        "featured": false
+      },
+      {
+        "id": "kinetic-brand",
+        "tag": "PROJECT 03",
+        "category": "MOTION & BRAND SYSTEM",
+        "categoryKey": "motion",
+        "title": "Kinetic Brand Odyssey",
+        "tagline": "Procedural visual universe and modular motion guidelines for aerospace.",
+        "description": "A comprehensive procedural visual identity and modular motion language built for a vanguard global aerospace enterprise with generative Houdini dynamics.",
+        "techTags": [
+          "Generative Audio",
+          "Identity Guidelines",
+          "Houdini FX",
+          "Procedural"
+        ],
+        "systemBadge": "PROCEDURAL HOUDINI CORE",
+        "badgeColor": "secondary",
+        "stats": [
+          {
+            "label": "SYSTEM",
+            "value": "Houdini 20"
+          },
+          {
+            "label": "ASSETS",
+            "value": "120+ Modules"
+          },
+          {
+            "label": "AUDIO",
+            "value": "Generative"
+          }
+        ],
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAp6Xc0hrDT_7hTlhH73imKMYMKGlkVbCs2_OG7JRXDhZsRtSOQA6xrKGFlqn6LokLlMuKkPswhjeCk24wwDwYrG1w01FrxVIGvR8z97daZDA86wWQDpyUCjTyTqES4IHmbZi_Sqw1Yr-KakOenzAoyI0xBb9yFPEVBY9Z22MsZaLZCsUqUnwa5AC0PAgLjf9iV1WGR6M0Sf_KdHTqCYVD3hRLJqa-R9VjvoKTykVI",
+        "link": "#contact",
+        "featured": false
+      }
+    ],
+    "ar": [
+      {
+        "id": "project-2306",
+        "tag": "مشروع الريادة الرئيسي",
+        "category": "تجسيد معماري سينمائي",
+        "categoryKey": "cgi",
+        "title": "دفتر المصروفات",
+        "tagline": "كميبركر",
+        "description": "طكمطمجمجرنحيخنرحخن",
+        "techTags": [
+          "صوت مكاني",
+          "تتبع الأشعة",
+          "إضاءة Lumen"
+        ],
+        "systemBadge": "تطبيق الدفتر المحاسبي ",
+        "badgeColor": "secondary",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBSYs4TS5BN9_odNPph_rUeZiywmNiHkqN3gqbSdkycBIGLEij-QDNGQ4wUnutIZfIuE6tuv-klqQ67t8Y0UOGONtyyafGqmcmVXBdMfaOEn5nEnKXVuXGL2L4Uusbaq9yzxsfkIZWbJkFu0Y-NKF1an9pTndQiOJr1S7IKub2nu1AVZrLBCywOPwm4bhsOjj0DmP1elJmMN4BPVG8LK-D6kaVX50l8mi7xkUbEYYs",
+        "link": "#contact",
+        "featured": true,
+        "stats": [
+          {
+            "label": "الدقة",
+            "value": "8K UHD"
+          },
+          {
+            "label": "المحرك",
+            "value": "Unreal 5.4"
+          },
+          {
+            "label": "معدل الإطارات",
+            "value": "60 FPS"
+          }
+        ]
+      },
+      {
+        "id": "neo-metropolis",
+        "tag": "مشروع الريادة الرئيسي",
+        "category": "تجسيد معماري سينمائي",
+        "categoryKey": "cgi",
+        "title": "نيو-متروبوليس ثلاثي الأبعاد",
+        "tagline": "توأم رقمي سيادي كامل تم تصييره فورياً بدقة 8K فائقة.",
+        "description": "مشروع حضري ريادي في الرياض تم تجسيده ببراعة سينمائية. يتضمن محاكاة الإضاءة التفاعلية بتقنية Lumen في الوقت الفعلي، وتدرج الضوء مع أوقات اليوم، وتجربة صوت مكاني غامرة.",
+        "techTags": [
+          "صوت مكاني",
+          "تتبع الأشعة",
+          "إضاءة Lumen",
+          "دقة 8K فورية"
+        ],
+        "systemBadge": "UNREAL ENGINE 5.4 // 8K MASTER",
+        "badgeColor": "secondary",
+        "featured": false,
+        "stats": [
+          {
+            "label": "الدقة",
+            "value": "8K UHD"
+          },
+          {
+            "label": "المحرك",
+            "value": "Unreal 5.4"
+          },
+          {
+            "label": "معدل الإطارات",
+            "value": "60 FPS"
+          }
+        ],
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBSYs4TS5BN9_odNPph_rUeZiywmNiHkqN3gqbSdkycBIGLEij-QDNGQ4wUnutIZfIuE6tuv-klqQ67t8Y0UOGONtyyafGqmcmVXBdMfaOEn5nEnKXVuXGL2L4Uusbaq9yzxsfkIZWbJkFu0Y-NKF1an9pTndQiOJr1S7IKub2nu1AVZrLBCywOPwm4bhsOjj0DmP1elJmMN4BPVG8LK-D6kaVX50l8mi7xkUbEYYs",
+        "link": "#contact"
+      },
+      {
+        "id": "aether-fintech",
+        "tag": "مشروع // 002",
+        "category": "منصة ويب مالية و WebGL",
+        "categoryKey": "webgl",
+        "title": "نظام إيثر للتداول المالي",
+        "tagline": "منصة تداول مؤسسية بسرعة أجزاء من الملي ثانية مع خريطة عمق ثلاثية الأبعاد.",
+        "description": "منصة تداول مؤسسية من الجيل القادم مزودة بخريطة عمق سيولة حجمية ثلاثية الأبعاد، ونواة اتصالات WebSocket عالية الإنتاجية، وتفاعلات فائقة الاستجابة.",
+        "techTags": [
+          "دفتر أوامر WebGL",
+          "اتصال WebSocket",
+          "TypeScript",
+          "صفر تأخير"
+        ],
+        "systemBadge": "بنية تحتية خالية من التأخير",
+        "badgeColor": "primary",
+        "stats": [
+          {
+            "label": "زمن الاستجابة",
+            "value": "< 1.2ms"
+          },
+          {
+            "label": "إطار العمل",
+            "value": "Next.js 15"
+          },
+          {
+            "label": "معدل البيانات",
+            "value": "100k msg/s"
+          }
+        ],
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAAMpfZ90KdZnfCvn7PHYum0Qkrtq4u35KAmmsNTBxg5KaLHI9TaWs3H988OalJ0gwrdg-iW2RET8PA9_CuGhUQCabnoABkphyLV6-OF6q7RX8azziVyQAigSqhQNg-999VQbxuYTuTuNXgCrpYPhKvtN8K8fDWNV4Vrm16HMaNAmoP9-fV-Df8kJ9E6PZCahGNwaIlX8thDYORda_YDWBsJCpamL6C0wqHVxS20cQ",
+        "link": "#contact",
+        "featured": false
+      },
+      {
+        "id": "kinetic-brand",
+        "tag": "مشروع // 003",
+        "category": "هوية حركية وبصرية",
+        "categoryKey": "motion",
+        "title": "أوديسي العلامة الحركية",
+        "tagline": "عالم بصري إجرائي ولغة حركية معيارية لقطاع الطيران والفضاء.",
+        "description": "هوية بصرية إجرائية متكاملة ولغة حركية معيارية تم بناؤها لصالح مؤسسة طيران وفضاء عالمية رائدة مدعومة بمحاكاة ديناميكية عبر Houdini.",
+        "techTags": [
+          "صوت توليدي",
+          "إرشادات الهوية",
+          "محاكاة Houdini",
+          "إجرائي"
+        ],
+        "systemBadge": "نظام إجرائي عبر HOUDINI",
+        "badgeColor": "secondary",
+        "stats": [
+          {
+            "label": "النظام",
+            "value": "Houdini 20"
+          },
+          {
+            "label": "الأصول الرقمية",
+            "value": "120+ موديول"
+          },
+          {
+            "label": "الصوت",
+            "value": "توليدي نقي"
+          }
+        ],
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAp6Xc0hrDT_7hTlhH73imKMYMKGlkVbCs2_OG7JRXDhZsRtSOQA6xrKGFlqn6LokLlMuKkPswhjeCk24wwDwYrG1w01FrxVIGvR8z97daZDA86wWQDpyUCjTyTqES4IHmbZi_Sqw1Yr-KakOenzAoyI0xBb9yFPEVBY9Z22MsZaLZCsUqUnwa5AC0PAgLjf9iV1WGR6M0Sf_KdHTqCYVD3hRLJqa-R9VjvoKTykVI",
+        "link": "#contact",
+        "featured": false
+      }
+    ]
+  },
+  "services": {
+    "en": [
+      {
+        "id": "software",
+        "code": "01 // CODE ARCHITECTURE",
+        "title": "Software & Applications",
+        "description": "Engineered for velocity and uncompromising reliability. We build cloud-native backends, reactive cross-platform client applications, and mission-critical microservices tailored to complex domains.",
+        "icon": "Terminal",
+        "tags": [
+          "REACT NATIVE",
+          "RUST CORE",
+          "NEXT.JS 15",
+          "POSTGRESQL",
+          "KUBERNETES"
+        ],
+        "spanCols": 2,
+        "glowColor": "primary"
+      },
+      {
+        "id": "webgl",
+        "code": "02 // WEB SENSORY",
+        "title": "Web Design & WebGL",
+        "description": "Interactive 3D digital flagship portals, bespoke GLSL shaders, micro-choreography, and fluid kinetic layouts crafted to fascinate.",
+        "icon": "Globe",
+        "tags": [
+          "THREE.JS",
+          "GLSL SHADERS",
+          "GSAP"
+        ],
+        "spanCols": 1,
+        "glowColor": "secondary"
+      },
+      {
+        "id": "motion",
+        "code": "03 // KINETIC ART",
+        "title": "Motion Graphics & 3D",
+        "description": "Visual brand universes, particle simulations, procedural mechanics, and dynamic typography that redefine brand perception.",
+        "icon": "Film",
+        "tags": [
+          "CINEMA 4D",
+          "HOUDINI",
+          "OCTANE"
+        ],
+        "spanCols": 1,
+        "glowColor": "secondary"
+      },
+      {
+        "id": "realestate",
+        "code": "04 // ARCHITECTURAL",
+        "title": "Real Estate CGI",
+        "description": "Ultra-realistic 4K architectural CGI walkthroughs, Lumen lighting environments, and interactive spatial walkthroughs for sovereign mega-projects.",
+        "icon": "Building",
+        "tags": [
+          "UNREAL ENGINE 5",
+          "4K FILM",
+          "LUMEN"
+        ],
+        "spanCols": 1,
+        "glowColor": "primary"
+      },
+      {
+        "id": "video",
+        "code": "05 // POST PRODUCTION",
+        "title": "Video Post & Grading",
+        "description": "Precision color science, editorial pacing, composite VFX, and seamless localization tailoring digital media for worldwide release.",
+        "icon": "Sliders",
+        "tags": [
+          "DAVINCI RESOLVE",
+          "ACES PIPELINE",
+          "DOLBY VISION"
+        ],
+        "spanCols": 1,
+        "glowColor": "secondary"
+      }
+    ],
+    "ar": [
+      {
+        "id": "software",
+        "code": "01 // هندسة البرمجيات",
+        "title": "البرمجيات والتطبيقات المتطورة",
+        "description": "مصممة للسرعة والاعتمادية الفائقة. نبني بنى تحتية سحابية، وتطبيقات متجاوبة عبر المنصات، وخدمات دقيقة للمجالات المعقدة.",
+        "icon": "Terminal",
+        "tags": [
+          "REACT NATIVE",
+          "RUST CORE",
+          "NEXT.JS 15",
+          "POSTGRESQL",
+          "KUBERNETES"
+        ],
+        "spanCols": 2,
+        "glowColor": "primary"
+      },
+      {
+        "id": "webgl",
+        "code": "02 // التجارب الرقمية",
+        "title": "تصميم المواقع و WebGL",
+        "description": "بوابات رقمية تفاعلية ثلاثية الأبعاد، تظليل بصري مخصص عبر GLSL، حركات دقيقة، وتخطيطات ديناميكية تخطف الأنظار.",
+        "icon": "Globe",
+        "tags": [
+          "THREE.JS",
+          "GLSL SHADERS",
+          "GSAP"
+        ],
+        "spanCols": 1,
+        "glowColor": "secondary"
+      },
+      {
+        "id": "motion",
+        "code": "03 // الفن الحركي",
+        "title": "الموشن جرافيكس والأبعاد الثلاثية",
+        "description": "عوالم بصرية للعلامات التجارية، محاكاة الجسيمات الدقيقة، وحركيات ديناميكية تعيد تعريف الحضور الرقمي.",
+        "icon": "Film",
+        "tags": [
+          "CINEMA 4D",
+          "HOUDINI",
+          "OCTANE"
+        ],
+        "spanCols": 1,
+        "glowColor": "secondary"
+      },
+      {
+        "id": "realestate",
+        "code": "04 // الرؤية المعمارية",
+        "title": "التجسيد المعماري CGI",
+        "description": "جولات معمارية بدقة 4K واقعية للغاية، وإضاءة ديناميكية بتقنية Lumen، وتجارب مكانية تفاعلية للمشاريع الكبرى.",
+        "icon": "Building",
+        "tags": [
+          "UNREAL ENGINE 5",
+          "4K FILM",
+          "LUMEN"
+        ],
+        "spanCols": 1,
+        "glowColor": "primary"
+      },
+      {
+        "id": "video",
+        "code": "05 // الإنتاج الرقمي",
+        "title": "مونتاج ومعالجة الفيديو",
+        "description": "معالجة ألوان دقيقة، إيقاع سينمائي متزن، ومؤثرات بصرية متقدمة مهيأة للنشر والانتشار العالمي.",
+        "icon": "Sliders",
+        "tags": [
+          "DAVINCI RESOLVE",
+          "ACES PIPELINE",
+          "DOLBY VISION"
+        ],
+        "spanCols": 1,
+        "glowColor": "secondary"
+      }
+    ]
+  }
+}
